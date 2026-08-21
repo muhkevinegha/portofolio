@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portofolio - Muhammad Kevin Egha Nugraha</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Lucide Icons untuk ikon teknologi -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+  <!-- Header / Navigasi -->
+  <header>
+    <div class="logo"><i data-lucide="network"></i> Portofolio</div>
+    <nav>
+      <ul>
+        <li><a href="#tentang">Tentang</a></li>
+        <li><a href="#keahlian">Keahlian</a></li>
+        <li><a href="#proyek">Proyek</a></li>
+        <li><a href="#testimoni">Testimoni</a></li>
+        <li><a href="#kontak">Kontak</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-content">
+      <div class="badge"><i data-lucide="wifi"></i> Network & System Specialist</div>
+      <h1>Halo, Saya <span id="nama-pengguna">Muhammad Kevin Egha Nugraha</span></h1>
+      <p>Siswa Teknik Komputer & Jaringan yang berfokus pada administrasi server, infrastruktur jaringan, dan troubleshooting sistem.</p>
+      <div class="hero-buttons">
+        <a href="#proyek" class="btn btn-primary">Lihat Proyek <i data-lucide="arrow-right"></i></a>
+        <a href="#kontak" class="btn btn-secondary">Hubungi Saya</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section Tentang Saya dengan Foto Profil Oval -->
+  <section id="tentang" class="container">
+    <div class="about-wrapper">
+      <div class="about-image">
+        <!-- Foto Profil Berbentuk Oval -->
+        <img src="" alt="" class="profile-img-oval">
+        <div class="status-tag"><span class="dot"></span> Ready for Network Operations</div>
+      </div>
+      <div class="about-text">
+        <h2>Tentang Saya</h2>
+        <p>Saya <strong>Muhammad Kevin Egha Nugraha</strong>, seorang antusias di bidang <strong>Teknik Komputer dan Jaringan (TKJ)</strong>. Terbiasa menangani perancangan topologi jaringan, konfigurasi perangkat router/switch, hingga pengelolaan Server Linux/Windows.</p>
+        
+        <!-- Data Diri Singkat -->
+        <ul class="biodata-list">
+          <li><strong>Nama Lengkap:</strong> Muhammad Kevin Egha Nugraha</li>
+          <li><strong>Jurusan:</strong> Teknik Komputer & Jaringan (TKJ)</li>
+          <li><strong>Spesialisasi:</strong> Routing, Switching, & Linux Server</li>
+          <li><strong>Status:</strong> Terbuka untuk Magang / Work Opportunity</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section Keahlian TKJ -->
+  <section id="keahlian" class="container bg-light">
+    <h2>Keahlian Utama</h2>
+    <div class="card-grid">
+      <div class="skill-card">
+        <i data-lucide="router" class="icon"></i>
+        <h3>Jaringan & Routing</h3>
+        <p>Konfigurasi MikroTik, Cisco, VLAN, Bandwidth Management (Queue), & Routing Dynamic.</p>
+      </div>
+      <div class="skill-card">
+        <i data-lucide="server" class="icon"></i>
+        <h3>Administrasi Server</h3>
+        <p>Instalasi & konfigurasi Linux (Debian/Ubuntu Server), Web Server, DNS, & DHCP.</p>
+      </div>
+      <div class="skill-card">
+        <i data-lucide="cable" class="icon"></i>
+        <h3>Infrastruktur Kabel</h3>
+        <p>Instalasi LAN (RJ45), Fiber Optic (Splicing & OPM test), serta manajemen Rack Server.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section Proyek TKJ -->
+  <section id="proyek" class="container">
+    <h2>Proyek Jaringan</h2>
+    <div class="card-grid">
+      <div class="card">
+        <div class="tag">Network</div>
+        <h3>Implementasi Router MikroTik Hotspot</h3>
+        <p>Membangun jaringan Wi-Fi Publik dengan manajemen Voucher menggunakan User Manager & QOS bandwidth.</p>
+      </div>
+      <div class="card">
+        <div class="tag">Server</div>
+        <h3>Membangun Home Lab Server</h3>
+        <p>Konfigurasi server lokal menggunakan Proxmox VE untuk virtualisasi web server dan NAS storage.</p>
+      </div>
+      <div class="card">
+        <div class="tag">Fiber Optic</div>
+        <h3>Perancangan Topologi FTTH</h3>
+        <p>Desain dan perakitan jalur kabel Fiber Optic skala kecil menggunakan metode Fusion Splicing.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section Testimoni -->
+  <section id="testimoni" class="container bg-light">
+    <h2>Apa Kata Mereka?</h2>
+    <p class="section-subtitle">Rekomendasi dari pembimbing, supervisor, dan klien kerja.</p>
+
+    <div class="card-grid">
+      <div class="testimonial-card">
+        <div class="profile-header">
+          <img src="" class="avatar">
+          <div class="profile-info">
+            <h4></h4>
+            <span>Guru Pembimbing TKJ</span>
+          </div>
+        </div>
+        <p class="quote">"Kevin sangat terampil dalam konfigurasi MikroTik dan troubleshooting jaringan. Cepat dan terstruktur!"</p>
+      </div>
+
+      <div class="testimonial-card">
+        <div class="profile-header">
+          <img src="" class="avatar">
+          <div class="profile-info">
+            <h4></h4>
+            <span>IT Supervisor - NetSpeed ISP</span>
+          </div>
+        </div>
+        <p class="quote">"Pengoperasian server Linux dan perapihan kabel fiber optic saat PKL dilakukan secara profesional dan rapi."</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section Kontak -->
+  <section id="kontak" class="container">
+    <h2>Hubungi Saya</h2>
+    <p>Tertarik bekerja sama atau ingin mendiskusikan proyek jaringan?</p>
+    <button id="btn-kontak" class="btn btn-primary"><i data-lucide="mail"></i> Kirim Pesan</button>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 Muhammad Kevin Egha Nugraha. Designed with Network Precision.</p>
+  </footer>
+
+  <!-- Inisialisasi Ikon -->
+  <script>
+    lucide.createIcons();
+  </script>
+  <script src="script.js"></script>
+</body>
+</html>
